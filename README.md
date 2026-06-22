@@ -15,7 +15,7 @@ Executed an end-to-end Order-to-Cash (O2C) cycle in a live SAP S/4HANA Cloud env
 - Execute a complete O2C cycle from sales order to customer payment clearing
 - Demonstrate SD–MM–FI cross-module integration in SAP S/4HANA
 - Handle a real-world exception (billing correction with automatic FI reversal)
-- Verify the complete document flow using SAP Process Flow view
+- Verify the complete document flow using the SAP Process Flow view
 
 ---
 
@@ -42,7 +42,7 @@ During the cycle, a billing correction was required. This involved:
 - Cancelling the original billing document
 - Automatic FI reversal of the cancelled invoice
 - Reissuing a corrected billing document
-- Verifying the complete document flow in SAP Process Flow view
+- Verifying the complete document flow in the SAP Process Flow view
 
 This demonstrates practical competency in handling real-world exceptions, not just textbook processes.
 
@@ -52,8 +52,7 @@ This demonstrates practical competency in handling real-world exceptions, not ju
 
 | File | Description |
 |------|-------------|
-| `O2C_Cycle_Documentation.pptx` | Full O2C documentation with SAP screenshots and document flow |
-| `screenshots/` | SAP screenshots for each step including Process Flow view |
+| `O2C_Cycle_Documentation.pptx` | Full O2C documentation with SAP screenshots and document flow. SAP screenshots for each step, including Process Flow view |
 
 ---
 
